@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-mail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "DSH 邮件插件：多账户 IMAP 收件、纯文本发信与安全阅读",

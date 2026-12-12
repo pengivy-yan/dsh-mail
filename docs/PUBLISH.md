@@ -18,7 +18,7 @@
 cd <插件目录>
 git init
 git add .
-git commit -m "DSH Mail 0.1.0"
+git commit -m "DSH Mail 0.1.1"
 git branch -M main
 git remote add origin https://github.com/<your-name>/dsh-mail.git
 git push -u origin main
