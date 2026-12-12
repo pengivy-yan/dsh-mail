@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+accounts.json
+oauth-clients.json
+.credentials.yaml

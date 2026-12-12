@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Mail",
+    "description": "Read and send mail inside DSH: multi-account IMAP, plain-text composing, safe reading.",
+    "detail": "docs/DETAIL.md"
+  }
+}

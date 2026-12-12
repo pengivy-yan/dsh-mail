@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-mail
+      name: '@local/dsh-mail'

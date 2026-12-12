@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "邮件",
+    "description": "在 DSH 中收发邮件：多账户 IMAP 收件、纯文本发信、安全阅读。",
+    "detail": "docs/DETAIL.md"
+  }
+}
