@@ -2,7 +2,7 @@
 
 ## 目标与边界
 
-把 `E:\study\1-项目\软件\mail`（research-mail 0.0.12，Electron）的邮件能力做成 DSH 本地插件。选择「Host 服务 + Client 面板」而不是 Electron 窗口：DSH 插件无法创建独立窗口/托盘，但可以在左栏放图标、在主区放整页 UI，并复用 DSH 的凭据库与本地服务器。
+把原 research-mail 0.0.12（Electron）工程的邮件能力做成 DSH 本地插件。选择「Host 服务 + Client 面板」而不是 Electron 窗口：DSH 插件无法创建独立窗口/托盘，但可以在左栏放图标、在主区放整页 UI，并复用 DSH 的凭据库与本地服务器。
 
 原版的功能对照：
 

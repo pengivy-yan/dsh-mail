@@ -15,7 +15,7 @@
 2. 在本目录初始化并推送：
 
 ```bash
-cd E:/study/dsh/dsh-mail
+cd <插件目录>
 git init
 git add .
 git commit -m "DSH Mail 0.1.0"
@@ -54,7 +54,7 @@ plugin_manager  action=install_bundle  target=<克隆目录的绝对路径>
 如果不想用 scope，也可以改成未被占用的名字，例如 `dsh-mail-plugin`。改完后：
 
 ```bash
-cd E:/study/dsh/dsh-mail
+cd <插件目录>
 npm login
 npm publish --access public
 ```
